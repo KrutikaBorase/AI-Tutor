@@ -3,7 +3,7 @@
 AI Tutor is a privacy-focused, locally running AI learning assistant built with Python, Streamlit, and Ollama.
 It helps users understand concepts, generate quizzes, and learn interactively through a simple AI-powered interface.
 
-✨ Features
+✨ Features 
 🎯 Personalized Learning
 AI Tutor supports multiple education levels and adapts explanations based on the selected learning level.
 - School
